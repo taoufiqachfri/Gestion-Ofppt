@@ -1,0 +1,95 @@
+
+{
+  "programme": [
+    {
+      "id": 1,
+      "equipe1": "Maroc",
+      "equipe2": "Comores",
+      "date": "2025-12-21",
+      "heure": "20:00",
+      "stade": "Prince Moulay Abdellah",
+      "ville": "Rabat"
+    },
+    {
+      "id": 2,
+      "equipe1": "Egypte",
+      "equipe2": "Maroc",
+      "date": "2025-12-26",
+      "heure": "18:00",
+      "stade": "Grand Stade de Tanger",
+      "ville": "Tanger"
+    },
+    {
+      "id": 3,
+      "equipe1": "Senegal",
+      "equipe2": "Botswana",
+      "date": "2025-12-22",
+      "heure": "17:00",
+      "stade": "Grand Stade de Marrakech",
+      "ville": "Marrakech"
+    },
+    {
+      "id": 4,
+      "equipe1": "Algerie",
+      "equipe2": "Soudan",
+      "date": "2025-12-23",
+      "heure": "20:00",
+      "stade": "Stade Moulay Hassan",
+      "ville": "Rabat"
+    },
+    {
+      "id": 5,
+      "equipe1": "Tunisie",
+      "equipe2": "Ouganda",
+      "date": "2025-12-24",
+      "heure": "18:00",
+      "stade": "Stade de Fes",
+      "ville": "Fes"
+    },
+    {
+      "id": 6,
+      "equipe1": "Cameroun",
+      "equipe2": "Gabon",
+      "date": "2025-12-24",
+      "heure": "21:00",
+      "stade": "Grand Stade d'Agadir",
+      "ville": "Agadir"
+    },
+    {
+      "id": 7,
+      "equipe1": "Cote d'Ivoire",
+      "equipe2": "Mozambique",
+      "date": "2025-12-25",
+      "heure": "17:00",
+      "stade": "Stade de Marrakech",
+      "ville": "Marrakech"
+    },
+    {
+      "id": 8,
+      "equipe1": "Nigeria",
+      "equipe2": "Tanzanie",
+      "date": "2025-12-25",
+      "heure": "20:00",
+      "stade": "Complexe Mohammed V",
+      "ville": "Casablanca"
+    },
+    {
+      "id": 9,
+      "equipe1": "Ghana",
+      "equipe2": "Angola",
+      "date": "2025-12-26",
+      "heure": "17:00",
+      "stade": "Grand Stade de Tanger",
+      "ville": "Tanger"
+    },
+    {
+      "id": 10,
+      "equipe1": "Mali",
+      "equipe2": "Zambie",
+      "date": "2025-12-27",
+      "heure": "20:00",
+      "stade": "Stade d'Agadir",
+      "ville": "Agadir"
+    }
+  ]
+}
